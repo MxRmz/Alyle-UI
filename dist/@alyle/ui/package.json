@@ -1,0 +1,170 @@
+{
+  "name": "@alyle/ui",
+  "version": "19.0.0",
+  "description": "Minimal Design, a set of components for Angular",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/A-l-y-l-e/Alyle-UI.git"
+  },
+  "bin": {
+    "lyl": "./style-compiler/main.js"
+  },
+  "keywords": [
+    "angular",
+    "components",
+    "web-components",
+    "material design",
+    "css-in-js",
+    "jss",
+    "minimal",
+    "ui",
+    "cropper"
+  ],
+  "author": "Enlcxx",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/A-l-y-l-e/Alyle-UI/issues"
+  },
+  "homepage": "https://alyle.dev/",
+  "dependencies": {
+    "tslib": "^2.2.0"
+  },
+  "peerDependencies": {
+    "@angular/core": "^18.0.0 || ^19.0.0 || ^20.0.0 || ^21.0.0",
+    "hammerjs": "^2.0.8"
+  },
+  "schematics": "./schematics/collection.json",
+  "ng-update": {
+    "packageGroup": [
+      "@alyle/ui"
+    ]
+  },
+  "module": "fesm2022/alyle-ui.mjs",
+  "typings": "index.d.ts",
+  "exports": {
+    "./package.json": {
+      "default": "./package.json"
+    },
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./fesm2022/alyle-ui.mjs"
+    },
+    "./avatar": {
+      "types": "./avatar/index.d.ts",
+      "default": "./fesm2022/alyle-ui-avatar.mjs"
+    },
+    "./badge": {
+      "types": "./badge/index.d.ts",
+      "default": "./fesm2022/alyle-ui-badge.mjs"
+    },
+    "./card": {
+      "types": "./card/index.d.ts",
+      "default": "./fesm2022/alyle-ui-card.mjs"
+    },
+    "./carousel": {
+      "types": "./carousel/index.d.ts",
+      "default": "./fesm2022/alyle-ui-carousel.mjs"
+    },
+    "./button": {
+      "types": "./button/index.d.ts",
+      "default": "./fesm2022/alyle-ui-button.mjs"
+    },
+    "./checkbox": {
+      "types": "./checkbox/index.d.ts",
+      "default": "./fesm2022/alyle-ui-checkbox.mjs"
+    },
+    "./color": {
+      "types": "./color/index.d.ts",
+      "default": "./fesm2022/alyle-ui-color.mjs"
+    },
+    "./dialog": {
+      "types": "./dialog/index.d.ts",
+      "default": "./fesm2022/alyle-ui-dialog.mjs"
+    },
+    "./divider": {
+      "types": "./divider/index.d.ts",
+      "default": "./fesm2022/alyle-ui-divider.mjs"
+    },
+    "./drawer": {
+      "types": "./drawer/index.d.ts",
+      "default": "./fesm2022/alyle-ui-drawer.mjs"
+    },
+    "./expansion": {
+      "types": "./expansion/index.d.ts",
+      "default": "./fesm2022/alyle-ui-expansion.mjs"
+    },
+    "./field": {
+      "types": "./field/index.d.ts",
+      "default": "./fesm2022/alyle-ui-field.mjs"
+    },
+    "./grid": {
+      "types": "./grid/index.d.ts",
+      "default": "./fesm2022/alyle-ui-grid.mjs"
+    },
+    "./icon": {
+      "types": "./icon/index.d.ts",
+      "default": "./fesm2022/alyle-ui-icon.mjs"
+    },
+    "./image-cropper": {
+      "types": "./image-cropper/index.d.ts",
+      "default": "./fesm2022/alyle-ui-image-cropper.mjs"
+    },
+    "./list": {
+      "types": "./list/index.d.ts",
+      "default": "./fesm2022/alyle-ui-list.mjs"
+    },
+    "./menu": {
+      "types": "./menu/index.d.ts",
+      "default": "./fesm2022/alyle-ui-menu.mjs"
+    },
+    "./radio": {
+      "types": "./radio/index.d.ts",
+      "default": "./fesm2022/alyle-ui-radio.mjs"
+    },
+    "./responsive": {
+      "types": "./responsive/index.d.ts",
+      "default": "./fesm2022/alyle-ui-responsive.mjs"
+    },
+    "./select": {
+      "types": "./select/index.d.ts",
+      "default": "./fesm2022/alyle-ui-select.mjs"
+    },
+    "./skeleton": {
+      "types": "./skeleton/index.d.ts",
+      "default": "./fesm2022/alyle-ui-skeleton.mjs"
+    },
+    "./slider": {
+      "types": "./slider/index.d.ts",
+      "default": "./fesm2022/alyle-ui-slider.mjs"
+    },
+    "./snack-bar": {
+      "types": "./snack-bar/index.d.ts",
+      "default": "./fesm2022/alyle-ui-snack-bar.mjs"
+    },
+    "./table": {
+      "types": "./table/index.d.ts",
+      "default": "./fesm2022/alyle-ui-table.mjs"
+    },
+    "./tabs": {
+      "types": "./tabs/index.d.ts",
+      "default": "./fesm2022/alyle-ui-tabs.mjs"
+    },
+    "./toolbar": {
+      "types": "./toolbar/index.d.ts",
+      "default": "./fesm2022/alyle-ui-toolbar.mjs"
+    },
+    "./tooltip": {
+      "types": "./tooltip/index.d.ts",
+      "default": "./fesm2022/alyle-ui-tooltip.mjs"
+    },
+    "./typography": {
+      "types": "./typography/index.d.ts",
+      "default": "./fesm2022/alyle-ui-typography.mjs"
+    },
+    "./themes/minima": {
+      "types": "./themes/minima/index.d.ts",
+      "default": "./fesm2022/alyle-ui-themes-minima.mjs"
+    }
+  },
+  "sideEffects": false
+}
